@@ -1,0 +1,3 @@
+Welcome to the PyDreambig wiki!
+
+This website is a tool for an english school in Cambodia (Cristina School - Dream Big Cambodia). With this tool, the teachers, volunteer people that arrives for weeks or fews months, can recognize easier the students and there names. I created this website because when I arrived to this project this was the biggest problem I found, so I decided create a tool that help everyone. After finish the first stage of the project, have all the students and the classes, the attendence list was a nice to have that would simplify the way to get the daily numbers of students, a very important information to the team that manage the school.
